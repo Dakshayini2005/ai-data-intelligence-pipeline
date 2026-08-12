@@ -1,0 +1,30 @@
+{
+  "canonical_entities": [
+    "OpenAI", "Anthropic", "Google DeepMind", "Meta AI", "Mistral AI",
+    "Cohere", "Stability AI", "Hugging Face", "xAI", "Microsoft",
+    "Google", "Amazon", "NVIDIA", "Scale AI", "Perplexity AI",
+    "Inflection AI", "Databricks", "Snowflake", "Character.AI", "Adept AI"
+  ],
+  "aliases": {
+    "Open AI": "OpenAI",
+    "OpenAI, Inc.": "OpenAI",
+    "OpenAI Inc": "OpenAI",
+    "Anthropic PBC": "Anthropic",
+    "Anthropic, PBC": "Anthropic",
+    "DeepMind": "Google DeepMind",
+    "Google Deepmind": "Google DeepMind",
+    "Facebook AI": "Meta AI",
+    "FAIR": "Meta AI",
+    "Mistral": "Mistral AI",
+    "HuggingFace": "Hugging Face",
+    "Hugging Face Inc": "Hugging Face",
+    "xAI Corp": "xAI",
+    "MSFT": "Microsoft",
+    "Nvidia Corporation": "NVIDIA",
+    "Nvidia": "NVIDIA",
+    "Scale": "Scale AI",
+    "Perplexity": "Perplexity AI",
+    "Character AI": "Character.AI",
+    "CharacterAI": "Character.AI"
+  }
+}

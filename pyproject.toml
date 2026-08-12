@@ -1,0 +1,14 @@
+[project]
+name = "ai-data-intelligence-pipeline"
+version = "0.1.0"
+description = "Scalable, fault-tolerant ingestion pipeline for AI startups, products, research papers, news, and jobs."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+
+[tool.black]
+line-length = 110
+
+[tool.ruff]
+line-length = 110
